@@ -31,4 +31,4 @@
 - **[Középső kártya – Mik voltak a kihívások?]:**
   „A Git-ágak összefésülése után teszteltük a játékmódokat. A hibákat megkerestük, javítottuk, majd újrateszteléssel véglegesítettük az appot.”
 - **[Jobb kártya – Mit adott nekünk?]:**
-  „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. Az utolsó dián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”
+  „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. A nyitódián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”

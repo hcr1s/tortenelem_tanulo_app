@@ -48,9 +48,9 @@
 ## 8. dia – Rövid önreflexió `[6:25 – 7:05]` (Banó Krisztián – Csapatvezető)
 - **[Bal kártya – Mi működött jól?]:** „Csapatvezetőként visszatekintve: a meglévő appok elemzése nagyon jó alapot adott, a négy játékmód miatt pedig változatos maradt a tanulás.”
 - **[Középső kártya – Mik voltak a kihívások?]:** „A Git-ágak összefésülése után teszteltük a játékmódokat. A hibákat megkerestük, javítottuk, majd újrateszteléssel véglegesítettük az appot.”
-- **[Jobb kártya – Mit adott nekünk?]:** „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. Az utolsó dián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”
+- **[Jobb kártya – Mit adott nekünk?]:** „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. A nyitódián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”
 
 ---
 
-## 9. dia – Források és linkek
-*(A két QR-kód kivetítve marad.)*
+## 9. dia – Források
+*(Nincs szöveg – csak kivetítve marad a zárásnál.)*

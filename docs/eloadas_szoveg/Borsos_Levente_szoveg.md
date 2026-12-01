@@ -14,4 +14,4 @@
 
 ## 6. dia – Feldolgozott témakörök (4–5.) `[4:35 – 5:05]` *(Folytatod a 6. dián, utánad Péter)*
 - **[Bal oszlop – A Rákosi-diktatúra + Archív fotó]:**
-  „Szintén én készítettem **a Rákosi-diktatúra** anyagát: az MDP pártállamát, az ÁVH-terrort, Recsket, az egyházüldözést Mindszenty perével, valamint a Rajk-pert és a kuláküldözést. Ezekhez kapcsolódik a **Történelmi Döntéshozó** szerepjáték motorom is, ahol korabeli helyzetekben kell dönteni.”
+  „Szintén én készítettem **a Rákosi-diktatúra** anyagát: az MDP pártállamát, az ÁVH-terrort, Recsket, az egyházüldözést Mindszenty perével, valamint a Rajk-pert és a kuláküldözést. A **Történelmi Döntéshozóban** végigpróbáltuk a korabeli döntési helyzeteket.”

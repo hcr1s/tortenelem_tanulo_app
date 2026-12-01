@@ -29,6 +29,6 @@
 - **[Bal kártya – Mi működött jól?]:**
   „Csapatvezetőként visszatekintve: a meglévő appok elemzése nagyon jó alapot adott, a négy játékmód miatt pedig változatos maradt a tanulás.”
 - **[Középső kártya – Mik voltak a kihívások?]:**
-  „A legnagyobb kihívás az érettségi anyag tömörítése és a párhuzamos Git-ágak ütközésmentes összehangolása volt.”
+  „A Git-ágak összefésülése után teszteltük a játékmódokat. A hibákat megkerestük, javítottuk, majd újrateszteléssel véglegesítettük az appot.”
 - **[Jobb kártya – Mit adott nekünk?]:**
-  „Viszont azzal, hogy mi írtuk meg a kérdéseket, idővonalakat és szerepjáték-helyzeteket, mi magunk is sokkal jobban megértettük ezt az 5 témakört – és egy olyan appot raktunk össze, amit érettségi előtt tényleg tudunk használni. Köszönjük szépen a figyelmet!”
+  „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. Az utolsó dián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”

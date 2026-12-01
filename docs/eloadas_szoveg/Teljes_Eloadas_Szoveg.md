@@ -20,7 +20,7 @@
 ---
 
 ## 4. dia – A TöriMester működés közben `[2:20 – 3:20]` (Bárjákter Dominik)
-- **[Bal kép – Témakör játékmódjai]:** „Az alkalmazás felületét és reszponzív sötétkék-arany dizájnját én terveztem. Ha a diák kiválaszt egy témakört, öt kártyát lát: egy elméleti **Villámjegyzetet**, és négy aktív játékmódot.”
+- **[Bal kép – Témakör játékmódjai]:** „A sötétkék-arany felületet én terveztem, és mobilnézetben is kipróbáltuk. Témakörönként egy **Villámjegyzet** és négy játékmód jelenik meg.”
 - **[Jobb kép – Villámkvíz működése]:** „A jobb oldali képen látszik a **Villámkvíz** akcióban: jó válasz esetén azonnal jön a `+25 XP` jutalom, frissül a széria, és megjelenik a történelmi magyarázat is.”
 - **[Alsó kártya – Beépített mechanikák]:** „Minden eredmény helyben mentődik a böngészőben (`localStorage`), így a Vegyes Érettségi Próbavizsgára is bármikor vissza lehet térni.”
 
@@ -34,23 +34,23 @@
 ---
 
 ## 6. dia – Feldolgozott érettségi témakörök (4–5.) `[4:35 – 5:35]`
-- **[Bal oszlop – A Rákosi-diktatúra + Archív fotó]:** *(Levente)* „Szintén én készítettem **a Rákosi-diktatúra** anyagát: az MDP pártállamát, az ÁVH-terrort, Recsket, az egyházüldözést Mindszenty perével, valamint a Rajk-pert és a kuláküldözést. Ezekhez kapcsolódik a **Történelmi Döntéshozó** szerepjáték motorom is, ahol korabeli helyzetekben kell dönteni.”
+- **[Bal oszlop – A Rákosi-diktatúra + Archív fotó]:** *(Levente)* „Szintén én készítettem **a Rákosi-diktatúra** anyagát: az MDP pártállamát, az ÁVH-terrort, Recsket, az egyházüldözést Mindszenty perével, valamint a Rajk-pert és a kuláküldözést. A **Történelmi Döntéshozóban** végigpróbáltuk a korabeli döntési helyzeteket.”
 - **[Jobb oszlop – Magyarország újranépesülése + Illusztráció]:** *(Péter)* „Az ötödik témakör az enyém volt: **Magyarország 18. századi újranépesülése és újranépesítése** – hogyan csökkent 3,5–4 millióra a népesség, hogyan zajlott a spontán belső vándorlás és a szervezett sváb betelepítés, és miért csökkent 40% alá a magyarok aránya. Ehhez készült a **Fogalom-párosító** és a teljes **XP/rangrendszer** is.”
 
 ---
 
 ## 7. dia – Fejlesztési munkamegosztás & GitHub `[5:35 – 6:25]` (Csóka Péter)
 - **[Bal oldali 4 kártya – Fejlesztői ágak]:** „A fejlesztést nem egyetlen fájlban összevissza csináltuk, hanem GitHubon mindenki saját feature-ágon dolgozott: Krisztián a `feature/krisztian-quiz`, Dominik a `feature/dominik-ui-timeline`, Levente a `feature/levente-story`, én pedig a `feature/peter-match-xp` ágon.”
-- **[Jobb oldali ábra – GitHub Commit & Branch Gráf]:** „Ezen a grafikonon látszik a valódi, szerteágazó commit-történetünk: mindenki a saját ágán fejlesztett, majd a kész részeket összefésültük a közös `main` ágra, végül külön ágon raktuk össze a dokumentációt és a prezentációt.”
+- **[Jobb oldali ábra – GitHub Commit & Branch Gráf]:** „A grafikon a fejlesztői ágakat mutatja. A `main` ágra fésülés után közösen ellenőriztük a működést és javítottuk a hibákat. A dokumentáció és a prezentáció külön ágon készült.”
 
 ---
 
 ## 8. dia – Rövid önreflexió `[6:25 – 7:05]` (Banó Krisztián – Csapatvezető)
 - **[Bal kártya – Mi működött jól?]:** „Csapatvezetőként visszatekintve: a meglévő appok elemzése nagyon jó alapot adott, a négy játékmód miatt pedig változatos maradt a tanulás.”
-- **[Középső kártya – Mik voltak a kihívások?]:** „A legnagyobb kihívás az érettségi anyag tömörítése és a párhuzamos Git-ágak ütközésmentes összehangolása volt.”
-- **[Jobb kártya – Mit adott nekünk?]:** „Viszont azzal, hogy mi írtuk meg a kérdéseket, idővonalakat és szerepjáték-helyzeteket, mi magunk is sokkal jobban megértettük ezt az 5 témakört – és egy olyan appot raktunk össze, amit érettségi előtt tényleg tudunk használni. Köszönjük szépen a figyelmet!”
+- **[Középső kártya – Mik voltak a kihívások?]:** „A Git-ágak összefésülése után teszteltük a játékmódokat. A hibákat megkerestük, javítottuk, majd újrateszteléssel véglegesítettük az appot.”
+- **[Jobb kártya – Mit adott nekünk?]:** „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. Az utolsó dián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”
 
 ---
 
-## 9. dia – Források
-*(Nincs szöveg – csak kivetítve marad a zárásnál.)*
+## 9. dia – Források és linkek
+*(A két QR-kód kivetítve marad.)*

@@ -16,4 +16,4 @@
 - **[Bal oldali 4 kártya – Fejlesztői ágak]:**
   „A fejlesztést nem egyetlen fájlban összevissza csináltuk, hanem GitHubon mindenki saját feature-ágon dolgozott: Krisztián a `feature/krisztian-quiz`, Dominik a `feature/dominik-ui-timeline`, Levente a `feature/levente-story`, én pedig a `feature/peter-match-xp` ágon.”
 - **[Jobb oldali ábra – GitHub Commit & Branch Gráf]:**
-  „Ezen a grafikonon látszik a valódi, szerteágazó commit-történetünk: mindenki a saját ágán fejlesztett, majd a kész részeket összefésültük a közös `main` ágra, végül külön ágon raktuk össze a dokumentációt és a prezentációt.”
+  „A grafikon a fejlesztői ágakat mutatja. A `main` ágra fésülés után közösen ellenőriztük a működést és javítottuk a hibákat. A dokumentáció és a prezentáció külön ágon készült.”

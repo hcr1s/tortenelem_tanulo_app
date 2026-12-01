@@ -8,7 +8,7 @@
 
 ## 4. dia – A TöriMester működés közben `[2:20 – 3:20]` *(Péter után a 3. diáról ide léptek)*
 - **[Bal kép – Témakör játékmódjai]:**
-  „Az alkalmazás felületét és reszponzív sötétkék-arany dizájnját én terveztem. Ha a diák kiválaszt egy témakört, öt kártyát lát: egy elméleti **Villámjegyzetet**, és négy aktív játékmódot.”
+  „A sötétkék-arany felületet én terveztem, és mobilnézetben is kipróbáltuk. Témakörönként egy **Villámjegyzet** és négy játékmód jelenik meg.”
 - **[Jobb kép – Villámkvíz működése]:**
   „A jobb oldali képen látszik a **Villámkvíz** akcióban: jó válasz esetén azonnal jön a `+25 XP` jutalom, frissül a széria, és megjelenik a történelmi magyarázat is.”
 - **[Alsó kártya – Beépített mechanikák]:**

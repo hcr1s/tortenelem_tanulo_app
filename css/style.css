@@ -158,6 +158,28 @@ body {
   flex-wrap: wrap;
 }
 
+.hero-qr-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.hero-qr-links a {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  color: var(--gold);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.hero-qr-links img {
+  display: block;
+  background: #fff;
+  image-rendering: pixelated;
+}
+
 .hero-stats-box {
   background: rgba(15, 20, 30, 0.55);
   border: 1px solid var(--border);

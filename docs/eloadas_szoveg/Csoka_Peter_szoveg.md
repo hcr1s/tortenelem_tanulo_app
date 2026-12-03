@@ -1,19 +1,10 @@
-# Csóka Péter – Előadásszöveg (Gamifikáció, Próbavizsga & GitHub)
+# Csóka Péter – Előadásszöveg
 
-## 3. dia – Előzetes kutatás `[2:00 – 2:20]` *(Levente után jössz, utána 4. dia)*
-- **[Jobb alsó kártya – Wordwall]:**
-  „**Péter** vagyok. Én a **Wordwall**-t választottam a magyar érettségihez passzoló párosítós és időrendes sablonjai miatt – ez adta az Idővonal-építő és a Fogalom-párosító ötletét.”
+## 3. dia – Wordwall
+„Én a Wordwall feladatait vizsgáltam. A változatos feladatformák ötlete fontos volt, de az új játékban ezek nem külön játékmódokként jelennek meg: a kérdések és választípusok a történeti küldetésbe illeszkednek.”
 
----
+## 6. dia – Magyarország újranépesülése
+„Az ötödik korszak Magyarország 18. századi újranépesülésével foglalkozik. A török kor utáni népességfogyást, a belső vándorlást és a betelepítéseket dolgozza fel.”
 
-## 6. dia – Feldolgozott témakörök (4–5.) `[5:05 – 5:35]` *(Levente után jössz, utána 7. dia)*
-- **[Jobb oszlop – Magyarország újranépesülése + Illusztráció]:**
-  „Az ötödik témakör az enyém volt: **Magyarország 18. századi újranépesülése és újranépesítése** – hogyan csökkent 3,5–4 millióra a népesség, hogyan zajlott a spontán belső vándorlás és a szervezett sváb betelepítés, és miért csökkent 40% alá a magyarok aránya. Ehhez készült a **Fogalom-párosító** és a teljes **XP/rangrendszer** is.”
-
----
-
-## 7. dia – Fejlesztési munkamegosztás & GitHub `[5:35 – 6:25]` *(Utánad Krisztián zár a 8. dián)*
-- **[Bal oldali 4 kártya – Fejlesztői ágak]:**
-  „A fejlesztést nem egyetlen fájlban összevissza csináltuk, hanem GitHubon mindenki saját feature-ágon dolgozott: Krisztián a `feature/krisztian-quiz`, Dominik a `feature/dominik-ui-timeline`, Levente a `feature/levente-story`, én pedig a `feature/peter-match-xp` ágon.”
-- **[Jobb oldali ábra – GitHub Commit & Branch Gráf]:**
-  „A grafikon a fejlesztői ágakat mutatja. A `main` ágra fésülés után közösen ellenőriztük a működést és javítottuk a hibákat. A dokumentáció és a prezentáció külön ágon készült.”
+## 7. dia – Fejlesztési folyamat
+„A csapat a kódot GitHubon kezelte. A fejlesztés során a funkciókat kipróbáltuk, a talált hibákat javítottuk, majd újra ellenőriztük a működést. A bemutató és a kutatási dokumentum továbbra is két külön fájl, és mindkettőt az új játékmenethez igazítottuk.”

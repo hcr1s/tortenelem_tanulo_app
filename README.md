@@ -1,24 +1,33 @@
-# ⚔️ TöriMester – Érettségi Kaland
+# Időőrök – A szétszakadt krónika
 
-Játékos történelem érettségi-felkészítő webalkalmazás az alábbi 5 kiemelt témakör feldolgozására:
-1. **Anjou (I.) Károly** – A királyi hatalom újbóli megszilárdítása, a visegrádi királytalálkozó
-2. **A második ipari forradalom** – Kutatás és fejlesztés, közlekedés, vegyipar, gépipar, elektronika
-3. **A Rákosi-diktatúra** – Pártállam, terror, egyházüldözés, koncepciós perek
-4. **A középkori város és lakói**
-5. **Magyarország újranépesülése és újranépesítése**
+Történelmi kalandjáték öt magyar témakörrel. Válassz korszakot, vegyél fel szerepet, kövesd a nyomokat, és segíts helyreállítani az idővonalat.
 
-## Játékmódok
-- 📜 **Villámjegyzet** – kulcsdátumok, fogalmak, összefüggések
-- ⚡ **Villámkvíz** – feleletválasztós kérdések azonnali magyarázattal és Vegyes Érettségi Próbavizsgával
-- ⏳ **Idővonal-építő** – események időrendbe állítása
-- 🔗 **Fogalom-párosító** – fogalmak és személyek összekapcsolása
-- 🎭 **Történelmi Döntéshozó** – interaktív szerepjáték helyzetek
+## A játék
 
-## Futtatás
-Nyisd meg az `index.html` fájlt bármely modern böngészőben (vagy indíts egy helyi statikus szervert, pl. `python -m http.server`).
+- **Öt korszak:** Anjou Károly, a második ipari forradalom, a Rákosi-korszak, a középkori város és Magyarország 18. századi újranépesülése.
+- **Három szerep:** a Krónikás egyszer kizárhat egy hamis nyomot; a Futár első hibája nem sebez; az Őrszem négy életerővel indul.
+- **Négy állomás:** a repedés, múltbeli nyomok, történeti döntés és a rift őre.
+- **Jutalmak:** XP és emléktöredékek; a haladás helyileg, a böngészőben mentődik.
+- **Súgó és visszajelzés:** kérdésenként használható nyomkizárás és válasz utáni magyarázat.
+
+## Elérés
+
+A GitHub Pages címe változatlan: [hcr1s.github.io/tortenelem_tanulo_app](https://hcr1s.github.io/tortenelem_tanulo_app/)
+
+## Helyi futtatás
+
+Nyisd meg az `index.html` fájlt modern böngészőben, vagy indíts statikus szervert a projekt könyvtárából, például `python -m http.server` paranccsal.
+
+## Dokumentáció
+
+- [Aktuális játékleírás](docs/CURRENT_GAME.md)
+- [Frissített bemutató](docs/ToriMester_Bemutato.pptx)
+- [Alkalmazáskutatás és játékmenet](docs/Tortenelem_Tanulo_Appok_Kutatasa.docx)
+- [Előadásszövegek](docs/eloadas_szoveg/)
 
 ## Készítők
-- **Banó Krisztián**
-- **Bárjákter Dominik**
-- **Borsos Levente**
-- **Csóka Péter**
+
+- Banó Krisztián
+- Bárjákter Dominik
+- Borsos Levente
+- Csóka Péter

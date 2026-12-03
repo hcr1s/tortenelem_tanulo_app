@@ -1,17 +1,10 @@
-# Borsos Levente – Előadásszöveg (Szerepjáték & Történelmi tartalom)
+# Borsos Levente – Előadásszöveg
 
-## 3. dia – Előzetes kutatás `[1:42 – 2:00]` *(Dominik után jössz, utánad Péter)*
-- **[Bal alsó kártya – Historicus]:**
-  „**Levente** vagyok. Én a **Historicus** kaland-alapú felépítését hoztam, ahol a diák aktív döntéseket hoz egy-egy korszakban – ebből született a Döntéshozó szerepjáték módunk.”
+## 3. dia – Historicus
+„Én a Historicus kalandközpontú felépítését vizsgáltam. Az aktív történelmi helyzetek inspirálták azt, hogy az Időőrökben is legyen döntési állomás a küldetés részeként.”
 
----
+## 5. dia – Középkori város
+„A középkori város témája a városi önkormányzatról, a különböző városi jogokról, a céhekről és a város lakóiról szól. A küldetés kérdései ezeket a fogalmakat teszik próbára.”
 
-## 5. dia – Feldolgozott témakörök (1–3.) `[4:10 – 4:35]` *(Dominik után jössz, majd 6. dia)*
-- **[3. oszlop – A középkori város + Városfal kép]:**
-  „A harmadik témakörben **a középkori várost és lakóit** dolgoztam fel: a városfalakkal védett önkormányzatot, a céhek világát, a patríciusokat és a *„városi levegő szabaddá tesz”* elvét.”
-
----
-
-## 6. dia – Feldolgozott témakörök (4–5.) `[4:35 – 5:05]` *(Folytatod a 6. dián, utánad Péter)*
-- **[Bal oszlop – A Rákosi-diktatúra + Archív fotó]:**
-  „Szintén én készítettem **a Rákosi-diktatúra** anyagát: az MDP pártállamát, az ÁVH-terrort, Recsket, az egyházüldözést Mindszenty perével, valamint a Rajk-pert és a kuláküldözést. A **Történelmi Döntéshozóban** végigpróbáltuk a korabeli döntési helyzeteket.”
+## 6. dia – Rákosi-korszak
+„A Rákosi-korszaknál az egypártrendszer, az ÁVH, Recsk, az egyházüldözés, a koncepciós perek és az erőltetett iparosítás kerül elő. A korabeli események történeti háttere adja a küldetés kérdéseinek alapját.”

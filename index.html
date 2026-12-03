@@ -2,167 +2,56 @@
 <html lang="hu">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TöriMester – Érettségi Kaland</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#111522" />
+  <title>Időőrök – A szétszakadt krónika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="bg-glow bg-glow-1"></div>
-  <div class="bg-glow bg-glow-2"></div>
-
+  <div class="grain"></div>
   <header class="topbar">
-    <div class="brand" id="btn-home" role="button" tabindex="0" title="Vissza a főoldalra">
-      <span class="brand-crest">⚔️</span>
-      <div>
-        <h1>TöriMester</h1>
-        <p class="brand-sub">Érettségi Kaland • 5 Témakör</p>
-      </div>
-    </div>
-
-    <div class="player-hud">
-      <div class="hud-pill" title="Jelenlegi rangod">
-        <span class="hud-icon">👑</span>
-        <span id="hud-rank">Kezdő Krónikás</span>
-      </div>
-      <div class="hud-pill" title="Összegyűjtött tapasztalati pont">
-        <span class="hud-icon">✨</span>
-        <span><strong id="hud-xp">0</strong> XP</span>
-      </div>
-      <div class="hud-pill" title="Leghosszabb hibátlan széria">
-        <span class="hud-icon">🔥</span>
-        <span><strong id="hud-streak">0</strong> széria</span>
-      </div>
-      <button class="btn-ghost btn-sm" id="btn-reset" title="Haladás nullázása">↺ Nullázás</button>
+    <button class="brand" id="btn-home" aria-label="Főoldal"><span class="brand-mark">⧖</span><span>IDŐŐRÖK<small>AZ ELTŰNT PILLANATOK NYOMÁBAN</small></span></button>
+    <div class="hud">
+      <span class="hud-chip"><i>✦</i><b id="hud-xp">0</b> XP</span>
+      <span class="hud-chip"><i>◈</i><b id="hud-relics">0</b> EMLÉK</span>
+      <button class="reset" id="btn-reset" title="Mentés törlése">⟲</button>
     </div>
   </header>
-
-  <main class="container" id="app-root">
-    <!-- Főmenü nézet -->
-    <section id="view-home" class="view active">
-      <div class="hero-card">
-        <div class="hero-text">
-          <span class="badge">Középszintű & Emelt Érettségi Felkészítő</span>
-          <h2>Tanuld meg az 5 kulcstémakört játékosan!</h2>
-          <p>
-            Válassz korszakot, olvasd át a tömör jegyzeteket, majd bizonyíts <strong>4 különböző játékmódban</strong>:
-            Villámkvíz, Idővonal-építő, Fogalom-párosító és Történelmi Döntéshozó!
-          </p>
-          <div class="hero-actions">
-            <button class="btn-primary" id="btn-exam-mode">🎓 Vegyes Érettségi Próbavizsga</button>
-            <button class="btn-secondary" id="btn-team-info">👥 Készítők & Módszertan</button>
-          </div>
+  <main>
+    <section class="view active" id="view-home">
+      <div class="landing">
+        <div class="landing-copy">
+          <div class="eyebrow"><span class="live-dot"></span> A KRÓNIKA MEGREPEDT</div>
+          <h1>A múlt<br><em>szétesik.</em></h1>
+          <p class="lead">Az idővonal darabjai rossz helyre kerültek. Merülj el öt korszakban, oldd meg a válságokat, és hozd vissza az elveszett emlékeket.</p>
+          <div class="landing-actions"><button class="btn-primary" id="btn-start">KÜLDETÉS INDÍTÁSA <span>↗</span></button><span class="microcopy">5 korszak · saját mentés · újrajátszható</span></div>
+          <div class="stats-line"><div><b>05</b><span>RIFT</span></div><div><b>∞</b><span>LEHETSÉGES ÚTVONAL</span></div><div><b>01</b><span>IDŐŐR</span></div></div>
         </div>
-        <div class="hero-stats-box">
-          <h3>Összesített haladás</h3>
-          <div class="progress-ring-wrap">
-            <div class="progress-bar-outer">
-              <div class="progress-bar-inner" id="overall-progress-bar" style="width: 0%"></div>
-            </div>
-            <span id="overall-progress-text">0% teljesítve</span>
-          </div>
-          <ul class="mini-legend">
-            <li><span>⚡</span> Villámkvíz – évszámok & tények</li>
-            <li><span>⏳</span> Idővonal – események sorrendje</li>
-            <li><span>🔗</span> Párosító – fogalmak & személyek</li>
-            <li><span>🎭</span> Szerepjáték – történelmi döntések</li>
-          </ul>
+        <div class="rift-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="rift-core">⧖</div><span class="orbit-label label-a">A KIRÁLY VÁROSA</span><span class="orbit-label label-b">1949 / 03:17</span><span class="orbit-label label-c">ISMERETLEN JEL</span>
+          <div class="spark spark-a">✦</div><div class="spark spark-b">✳</div><div class="spark spark-c">✧</div>
         </div>
       </div>
-
-      <h3 class="section-title">Válassz témakört</h3>
-      <div class="topics-grid" id="topics-grid">
-        <!-- JS tölti fel -->
-      </div>
+      <div class="section-head"><div><span class="eyebrow">VÁLASSZ REPEDÉST</span><h2>Hol kezdődik a történet?</h2></div><span class="section-note">Minden korszak egy külön küldetés.</span></div>
+      <div id="topics-grid" class="topics-grid"></div>
+      <footer>⧖ &nbsp; AZ IDŐ NEM JAVÍTJA MEG ÖNMAGÁT</footer>
     </section>
-
-    <!-- Témakör részletező / játékmód választó -->
-    <section id="view-topic" class="view">
-      <button class="btn-back" id="btn-back-home">← Vissza a témakörökhöz</button>
-      <div class="topic-banner" id="topic-banner">
-        <!-- JS tölti fel -->
-      </div>
-
-      <div class="modes-grid">
-        <div class="mode-card" data-mode="study">
-          <div class="mode-icon">📜</div>
-          <h4>Villámjegyzet & Térkép</h4>
-          <p>Az érettségihez szükséges legfontosabb évszámok, fogalmak és összefüggések.</p>
-          <span class="mode-tag">Elmélet</span>
-        </div>
-        <div class="mode-card" data-mode="quiz">
-          <div class="mode-icon">⚡</div>
-          <h4>Villámkvíz</h4>
-          <p>Feleletválasztós kérdések azonnali magyarázattal és kombó-pontozással.</p>
-          <span class="mode-tag" id="tag-quiz">0/5 kész</span>
-        </div>
-        <div class="mode-card" data-mode="timeline">
-          <div class="mode-icon">⏳</div>
-          <h4>Idővonal-építő</h4>
-          <p>Állítsd helyes időrendbe a korszak legfontosabb eseményeit!</p>
-          <span class="mode-tag" id="tag-timeline">Kihívás</span>
-        </div>
-        <div class="mode-card" data-mode="match">
-          <div class="mode-icon">🔗</div>
-          <h4>Fogalom-párosító</h4>
-          <p>Kösd össze a történelmi fogalmakat és személyeket a jelentésükkel.</p>
-          <span class="mode-tag" id="tag-match">Kihívás</span>
-        </div>
-        <div class="mode-card" data-mode="story">
-          <div class="mode-icon">🎭</div>
-          <h4>Történelmi Döntéshozó</h4>
-          <p>Lépj be a korszakba! Hozz stratégiai döntéseket történelmi helyzetekben.</p>
-          <span class="mode-tag" id="tag-story">Szerepjáték</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Aktív játéktér -->
-    <section id="view-game" class="view">
-      <div class="game-header">
-        <button class="btn-back" id="btn-back-topic">← Vissza a témakörhöz</button>
-        <div class="game-meta">
-          <span id="game-mode-badge" class="badge">Mód</span>
-          <span id="game-progress-text" class="game-progress-label">1 / 5</span>
-        </div>
-      </div>
-      <div class="game-stage" id="game-stage">
-        <!-- Dinamikus játéktartalom -->
+    <section class="view" id="view-game">
+      <div class="game-top"><button class="back" id="btn-back">← KÜLDETÉSVÁLASZTÓ</button><div class="run-chip"><span class="live-dot"></span><span id="run-title">KÜLDETÉS</span></div><div class="health" id="health"></div></div>
+      <div class="run-layout">
+        <aside class="run-sidebar">
+          <span class="eyebrow">IDŐVONAL / 01</span><h2 id="topic-title"></h2><p id="topic-subtitle"></p>
+          <div class="route-label">AZ ÚTVONALAD</div><div id="route" class="route"></div>
+          <div class="journal"><span>✦ IDŐŐR NAPLÓJA</span><p id="journal-text">„A múlt nem egyenes vonal. Figyeld meg, mi változik, amikor belenyúlsz.”</p></div>
+        </aside>
+        <section class="play-area" id="play-area"></section>
       </div>
     </section>
   </main>
-
-  <!-- Készítők modal -->
-  <div class="modal-backdrop" id="team-modal">
-    <div class="modal-card">
-      <button class="modal-close" id="btn-close-modal">✕</button>
-      <h3>👥 A TöriMester Csapat</h3>
-      <p class="modal-lead">
-        Az alkalmazás 4 fős csapatmunkában készült a történelem érettségi 5 kiemelt témakörének játékos feldolgozására.
-      </p>
-      <div class="team-list">
-        <div class="team-item">
-          <strong>Banó Krisztián</strong>
-          <span>Projektarchitektúra, Villámkvíz motor & Anjou Károly tananyag</span>
-        </div>
-        <div class="team-item">
-          <strong>Bárjákter Dominik</strong>
-          <span>UI/UX dizájn, Idővonal-építő & Második ipari forradalom</span>
-        </div>
-        <div class="team-item">
-          <strong>Borsos Levente</strong>
-          <span>Szerepjáték (Döntéshozó) motor & Rákosi-diktatúra, Középkori város</span>
-        </div>
-        <div class="team-item">
-          <strong>Csóka Péter</strong>
-          <span>Fogalom-párosító, XP/Rangrendszer & Magyarország újranépesítése</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <script src="js/data.js"></script>
   <script src="js/game.js"></script>
 </body>

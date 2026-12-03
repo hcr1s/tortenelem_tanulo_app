@@ -1,34 +1,16 @@
-# Banó Krisztián – Előadásszöveg (Csapatvezető)
+# Banó Krisztián – Előadásszöveg
 
-## 1. dia – Címoldal `[0:00 – 0:15]`
-„Sziasztok! **Banó Krisztián** vagyok, a projekt csapatvezetője, és a csapatommal – **Dominikkal, Leventével és Péterrel** – közösen készítettük el a **TöriMester** érettségi-felkészítő játékot.”
+## 1. dia – Címoldal
+„Sziasztok! Banó Krisztián vagyok. Dominikkal, Leventével és Péterrel együtt készítettük az Időőrök: A szétszakadt krónika című történelemjátékot. A játék öt korszakon vezet végig, történetbe ágyazott küldetésekkel.”
 
----
+## 2. dia – A projekt célja
+„A kiinduló ötlet az volt, hogy a történelmi tanulás ne csak hosszú szövegek olvasásából álljon. A játékos egy időrift nyomait követi, kérdésekre válaszol, és közben rögtön visszajelzést kap. A cél, hogy az események és az ok-okozati kapcsolatok egy küldetés részeként álljanak össze.”
 
-## 2. dia – Miért hoztuk létre a TöriMestert? `[0:15 – 1:05]`
-- **[Bal kártya – A hagyományos tanulás buktatói]:**
-  „A tervezés előtt megnéztük, miért nehéz ma érettségire készülni: a hosszú, tömbösített tankönyvi szövegek hamar elveszik a motivációt, nehéz fejben összerakni az ok-okozati láncot, és olvasás közben nincs azonnali visszajelzés, hogy tényleg értjük-e az anyagot.”
-- **[Jobb kártya – A TöriMester megoldása]:**
-  „Ezért hoztuk létre a TöriMestert: a tananyagot tömör, vizsgaközpontú jegyzetekre bontottuk, négy változatos játékmódot raktunk mellé, minden válasz után azonnali magyarázatot adunk, és XP-pontokkal, rangokkal tesszük izgalmassá a gyakorlást – végül pedig egy vegyes próbavizsgával is tesztelhető a tudás.”
+## 3. dia – Előzetes kutatás
+„Én a Paladin: Learn History alkalmazást vizsgáltam. A rövid leckék és az azonnali magyarázat ötlete jól illik ahhoz, hogy a küldetés kisebb kihívásokból épüljön fel. A többi csapattag más alkalmazásokat elemzett; ezekből a történetmesélés, a döntési helyzetek és a változatos feladatok adtak ötleteket.”
 
----
+## 5. dia – Anjou Károly
+„Az első korszak Anjou Károly uralkodását dolgozza fel. A Rozgonyi csata, a királyi hatalom megszilárdítása, az aranyforint és az 1335-ös visegrádi királytalálkozó is megjelenik a kérdésekben.”
 
-## 3. dia – Előzetes kutatás `[1:05 – 1:25]` *(Utánad Dominik beszél)*
-- **[Bal felső kártya – Paladin: Learn History]:**
-  „Csapatvezetőként az első feladatom az volt, hogy mindenki elemezzen egy létező tanulójátékot. Én a **Paladin: Learn History**-t választottam, mert 5 perces részekre bontja a történelmet, és minden kvíz után elmagyarázza a megoldást – ezt a Villámkvízünkbe emeltük át.”
-
----
-
-## 5. dia – Feldolgozott témakörök (1–3.) `[3:20 – 3:45]` *(Utánad Dominik beszél)*
-- **[1. oszlop – Anjou (I.) Károly + Visegrád kép]:**
-  „Az első témakört én állítottam össze: **Anjou Károly** hatalmának megszilárdítása a rozgonyi csatától az aranyforinton és az urburán át az 1335-ös visegrádi királytalálkozóig.”
-
----
-
-## 8. dia – Rövid önreflexió `[6:25 – 7:05]` *(Péter után te zársz)*
-- **[Bal kártya – Mi működött jól?]:**
-  „Csapatvezetőként visszatekintve: a meglévő appok elemzése nagyon jó alapot adott, a négy játékmód miatt pedig változatos maradt a tanulás.”
-- **[Középső kártya – Mik voltak a kihívások?]:**
-  „A Git-ágak összefésülése után teszteltük a játékmódokat. A hibákat megkerestük, javítottuk, majd újrateszteléssel véglegesítettük az appot.”
-- **[Jobb kártya – Mit adott nekünk?]:**
-  „A feladatok írása közben jobban megértettük az öt témakört, és lett egy saját appunk az érettségi gyakorlásához. A nyitódián mindkét linket megtaláljátok. Köszönjük szépen a figyelmet!”
+## 8. dia – Összegzés
+„A játék fejlesztése közben azt tanultuk meg, hogyan lehet a tananyagot rövid kihívásokká és döntésekké alakítani. A felület, a szövegek és a játékmenet többszöri javításon ment át. A játék és a GitHub-repó linkje a záró dián található. Köszönjük a figyelmet!”

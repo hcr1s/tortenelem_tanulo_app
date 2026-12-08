@@ -21,8 +21,8 @@ Nyisd meg az `index.html` fájlt modern böngészőben, vagy indíts statikus sz
 ## Dokumentáció
 
 - [Aktuális játékleírás](docs/CURRENT_GAME.md)
-- [Frissített bemutató](docs/ToriMester_Bemutato.pptx)
-- [Alkalmazáskutatás és játékmenet](docs/Tortenelem_Tanulo_Appok_Kutatasa.docx)
+- [Időőrök – bemutató (PPTX)](docs/Idoorok_Bemutato.pptx)
+- [Időőrök – alkalmazáskutatás és játékmenet (DOCX)](docs/Idoorok_Kutatasi_Dokumentum.docx)
 - [Előadásszövegek](docs/eloadas_szoveg/)
 
 ## Készítők

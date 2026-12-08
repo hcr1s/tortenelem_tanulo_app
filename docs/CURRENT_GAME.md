@@ -30,7 +30,7 @@ Az XP, a megszerzett emléktöredékek és a teljesített korszakok a böngész�
 
 ## Képek a dokumentációban
 
-A `docs/images/app_home.png`, `app_modes.png` és `app_quiz.png` a jelenlegi játékmenet alapján készült **felületterv**, nem élő alkalmazásból rögzített képernyőkép. A történelmi fotók forrásait a bemutató és a kutatási dokumentum sorolja fel.
+A `docs/images/app_home.png`, `app_modes.png` és `app_quiz.png` a korábbi TöriMester-verzió képei. Az előadás 4. diáján az Időőrök szerepválasztójáról és egy történeti döntéséről készült képernyőképek láthatók. A történelmi fotók forrásait a bemutató és a kutatási dokumentum sorolja fel.
 
 ## Elérés és fejlesztés
 

@@ -16,7 +16,7 @@
 „A Wordwall változatos feladatai ötletet adtak a kérdések különböző formáihoz. Ezek most egy közös történeti küldetésen belül jelennek meg.” — Csóka Péter
 
 ## 4. dia – Küldetés közben (Bárjákter Dominik)
-„Először kiválasztjuk a korszakot, majd a három szerep egyikét. A Krónikás egyszer kizárhat egy hamis nyomot, a Futár első hibája nem sebez, az Őrszem pedig eggyel több életerővel kezd. Ezután négy állomáson keresztül haladunk: a repedéstől a rift őréig. A képek a jelenlegi játékmenet felülettervei.”
+„Először kiválasztjuk a korszakot, majd a három szerep egyikét. A Krónikás egyszer kizárhat egy hamis nyomot, a Futár első hibája nem sebez, az Őrszem pedig eggyel több életerővel kezd. Ezután négy állomáson keresztül haladunk: a repedéstől a rift őréig. A képeken a játék szerepválasztója és egy történeti döntési helyzet látható.”
 
 ## 5. dia – Anjou Károly, ipari forradalom, középkori város
 „Az első korszak Anjou Károly uralkodását dolgozza fel: a Rozgonyi csatát, a királyi hatalom megszilárdítását és a visegrádi királytalálkozót.” — Banó Krisztián

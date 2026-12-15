@@ -1,24 +1,15 @@
 # Időőrök – A szétszakadt krónika
 
-Történelmi, körökre osztott stratégiai kaland öt érettségi témakörrel.
+Történelmi kirakójáték öt érettségi témakörrel.
 
-## Játékmenet
-- Válassz egy korszakot és három szerep egyikét: Krónikás (egy időmentes művelet), Futár (+2 idő), Őrszem (+3 erőforrás).
-- Minden küldetés 7 időegységgel, 6 erőforrással és három történelmi céllal indul. Műveleteket választhatsz szabad sorrendben; ezek költséggel, előfeltételekkel és eltérő hatásokkal rendelkeznek.
-- Érd el mindhárom célmutatón a 4 pontot. A történelmi napló megmagyarázza a döntések valódi hátterét.
-- Öt emlék helyreállítása zárja le a krónikát. A sikeres küldetések helyileg mentődnek.
+## Játékszabály
 
-A játék oktatási szimuláció, a számértékek játékmechanikai absztrakciók, nem történelmi mérések.
+Válassz korszakot. Kattints a szétszórt kártyákra, hogy elhelyezd őket a krónikában. A nyilakkal módosíthatod a sorrendet, vagy kiveheted a kártyát. Ellenőrizd a megoldást: ha mind az öt kártya jó helyen van, megkapod a korszak emlékét. Korlátlanul próbálkozhatsz. A három időőri szerep opcionális segítség, küldetésenként egy használattal.
 
-## Elérés
-https://hcr1s.github.io/tortenelem_tanulo_app/
+Játék: https://hcr1s.github.io/tortenelem_tanulo_app/
 
-## Dokumentáció
-- [Aktuális játékleírás](docs/CURRENT_GAME.md)
-- [Bemutató (PPTX)](docs/Idoorok_Bemutato.pptx) és [kutatási dokumentum (DOCX)](docs/Idoorok_Kutatasi_Dokumentum.docx): a korábbi játékmenet dokumentációja.
+[Jegyzet](https://docs.google.com/document/d/1z2fOsXyS_8LEGIfdPgNsfw4XrphVz1e_18aA3Gi-hqs/edit) | [Aktuális dokumentáció](docs/CURRENT_GAME.md)
 
-## Készítők
-- Banó Krisztián
-- Bárjákter Dominik
-- Borsos Levente
-- Csóka Péter
+A korábbi bemutató és kutatási dokumentum a régebbi játékmenetet mutatja.
+
+Készítők: Banó Krisztián, Bárjákter Dominik, Borsos Levente, Csóka Péter.

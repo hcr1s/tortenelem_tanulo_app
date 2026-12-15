@@ -1,23 +1,11 @@
-# Időőrök – A szétszakadt krónika
+# Aktuális játékmenet
 
-## Cél
-Öt emlék visszaszerzése öt önálló, történelmi stratégiai küldetésben. A játékos nem előre megadott válaszokat jelöl, hanem korlátozott idővel és erőforrásokkal gazdálkodik.
+Az öt küldetés célja a szétszakadt krónika helyreállítása. Mindegyik öt kártyából áll. Négy küldetés időrendi kirakó, a középkori város egy szemléltető fejlődési lánc. A kártyák sorrendje a kezdéskor keveredik.
 
-## Szerepek
-- Krónikás: egyszer időráfordítás nélkül hajthat végre egy elérhető műveletet.
-- Futár: egyszer 2 időegységet szerez vissza.
-- Őrszem: egyszer 3 erőforrást szerez vissza.
+A játékos kattintással helyezi el a kártyákat, nyilakkal rendezi át őket, és ellenőrzi a sorrendet. A játék megmondja, hány kártya van jó helyen. Korlátlan próbálkozás, nincs időkorlát vagy erőforrásrendszer.
 
-## Küldetés
-A játék 7 időegységgel és 6 erőforrással indul. Mindhárom célmutatón 4 pontot kell elérni. A nyolc korszakfüggő művelet közül szabadon lehet választani, ha az előfeltételek és a költségek teljesülnek. A műveletek egyszer használhatók. A történelmi következmények megjelennek a naplóban. Ha nincs több elérhető művelet vagy felhasználható képesség, a próbálkozás sikertelen, és újrakezdhető. A számok a stratégiai modell részei, nem történelmi statisztikák.
+Opcionális segítség, küldetésenként egyszer: Krónikás (egy nyom), Futár (egy üres hely helyes kitöltése), Őrszem (helyes pozíciók megjelölése). Nem kell szerepet választani az induláshoz.
 
-## Küldetések
-- Középkori város: önkormányzat, kézműipar, kereskedelem.
-- Anjou Károly: királyi hatalom, kincstár, kereskedelem.
-- Újranépesülés: lakosság, mezőgazdaság, megélhetés.
-- Második ipari forradalom: technológia, termelés, piac.
-- Rákosi-diktatúra: a pártállam, a terror és a gazdaság bizonyítékainak feltárása.
+A sikeres megoldásnál a teljes sorrend történelmi magyarázattal jelenik meg. Az első siker 100 XP-t és egy emléket ad; öt emlék zárja le a krónikát. A meglévő mentés megmarad.
 
-A sikeres fejezetek, az XP és az emlékek a böngésző localStorage tárhelyén mentődnek. A korábbi mentéseket a játék megtartja. A korábbi bemutató és kutatási dokumentum képei és mechanikái nem feltétlenül egyeznek az új verzióval.
-
-https://hcr1s.github.io/tortenelem_tanulo_app/
+A régebbi prezentáció és kutatási dokumentum nem az aktuális mechanikát mutatja.

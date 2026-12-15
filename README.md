@@ -1,32 +1,23 @@
 # Időőrök – A szétszakadt krónika
 
-Történelmi kalandjáték öt magyar témakörrel. Válassz korszakot, vegyél fel szerepet, kövesd a nyomokat, és segíts helyreállítani az idővonalat.
+Történelmi, körökre osztott stratégiai kaland öt érettségi témakörrel.
 
-## A játék
+## Játékmenet
+- Válassz egy korszakot és három szerep egyikét: Krónikás (egy időmentes művelet), Futár (+2 idő), Őrszem (+3 erőforrás).
+- Minden küldetés 7 időegységgel, 6 erőforrással és három történelmi céllal indul. Műveleteket választhatsz szabad sorrendben; ezek költséggel, előfeltételekkel és eltérő hatásokkal rendelkeznek.
+- Érd el mindhárom célmutatón a 4 pontot. A történelmi napló megmagyarázza a döntések valódi hátterét.
+- Öt emlék helyreállítása zárja le a krónikát. A sikeres küldetések helyileg mentődnek.
 
-- **Öt korszak:** Anjou Károly, a második ipari forradalom, a Rákosi-korszak, a középkori város és Magyarország 18. századi újranépesülése.
-- **Három szerep:** a Krónikás egyszer kizárhat egy hamis nyomot; a Futár első hibája nem sebez; az Őrszem négy életerővel indul.
-- **Négy állomás:** a repedés, múltbeli nyomok, történeti döntés és a rift őre.
-- **Jutalmak:** XP és emléktöredékek; a haladás helyileg, a böngészőben mentődik.
-- **Súgó és visszajelzés:** kérdésenként használható nyomkizárás és válasz utáni magyarázat.
+A játék oktatási szimuláció, a számértékek játékmechanikai absztrakciók, nem történelmi mérések.
 
 ## Elérés
-
-A GitHub Pages címe változatlan: [hcr1s.github.io/tortenelem_tanulo_app](https://hcr1s.github.io/tortenelem_tanulo_app/)
-
-## Helyi futtatás
-
-Nyisd meg az `index.html` fájlt modern böngészőben, vagy indíts statikus szervert a projekt könyvtárából, például `python -m http.server` paranccsal.
+https://hcr1s.github.io/tortenelem_tanulo_app/
 
 ## Dokumentáció
-
 - [Aktuális játékleírás](docs/CURRENT_GAME.md)
-- [Időőrök – bemutató (PPTX)](docs/Idoorok_Bemutato.pptx)
-- [Időőrök – alkalmazáskutatás és játékmenet (DOCX)](docs/Idoorok_Kutatasi_Dokumentum.docx)
-- [Előadásszövegek](docs/eloadas_szoveg/)
+- [Bemutató (PPTX)](docs/Idoorok_Bemutato.pptx) és [kutatási dokumentum (DOCX)](docs/Idoorok_Kutatasi_Dokumentum.docx): a korábbi játékmenet dokumentációja.
 
 ## Készítők
-
 - Banó Krisztián
 - Bárjákter Dominik
 - Borsos Levente
